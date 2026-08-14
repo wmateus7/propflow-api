@@ -1,0 +1,5 @@
+.git
+.gitignore
+writable/cache/*
+writable/logs/*
+tests/_support/_generated/*
